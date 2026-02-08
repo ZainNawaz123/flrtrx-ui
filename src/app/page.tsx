@@ -292,7 +292,6 @@ export default function Page() {
                     </button>
                   </div>
                   <div className="mt-2 text-xs text-zinc-500">
-                    Keep if you want. Safe to remove for minimal demo.
                   </div>
                 </div>
               </div>
